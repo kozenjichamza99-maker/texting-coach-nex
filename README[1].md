@@ -1,0 +1,1 @@
+# Texting Coach\nUpload screenshot or paste convo, get AI reply ideas.\nDeploy with Vercel.
